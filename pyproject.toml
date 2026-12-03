@@ -1,0 +1,11 @@
+[project]
+name = "aoc-workbench"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = ["advent-of-code-data>=2.0", "rich>=13"]
+
+[dependency-groups]
+dev = ["ruff", "watchfiles"]
+
+[tool.ruff]
+line-length = 88

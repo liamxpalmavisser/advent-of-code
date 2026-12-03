@@ -1,0 +1,15 @@
+# Python
+.venv/
+__pycache__/
+.ruff_cache/
+*.pyc
+
+# Advent of Code
+input.txt
+
+# Secrets
+.env
+.env.*
+
+# macOS
+.DS_Store
