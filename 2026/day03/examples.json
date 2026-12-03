@@ -1,7 +1,7 @@
 [
   {
     "file": "example.txt",
-    "part1": null,
+    "part1": 5,
     "part2": null
   }
 ]
