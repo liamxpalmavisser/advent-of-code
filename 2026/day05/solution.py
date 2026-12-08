@@ -25,6 +25,7 @@ def get_instruction(button: str, current_value: int) -> int:
     else:
         return int(str(current_value) + button)
 
+
 def get_new_instruction(button: str, current_value: int) -> int:
     if button.startswith("*"):
         result = current_value * int(button[1:])
@@ -47,6 +48,7 @@ def get_new_instruction(button: str, current_value: int) -> int:
 
     return current_value if result > 9999 else result
 
+
 def bfs2(buttons: list[str]):
     queue = [0]
     results = set([0])
@@ -65,7 +67,6 @@ def bfs2(buttons: list[str]):
     return results
 
 
-        
 def bfs(buttons: list[str]):
     queue = [(0, 0)]
     results = set()
